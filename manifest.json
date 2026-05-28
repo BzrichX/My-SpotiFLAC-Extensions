@@ -1,0 +1,12 @@
+{
+  "name": "my-music-extension",
+  "displayName": "My Music Extension",
+  "version": "1.0.0",
+  "description": "ส่วนขยายของฉัน",
+  "permissions": {
+    "network": ["*"], 
+    "storage": true,
+    "file": true
+  },
+  "type": ["metadata_provider", "download_provider"]
+}
